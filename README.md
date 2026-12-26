@@ -15,7 +15,4 @@ Currently focusing on game development with the **Godot Engine**.
 
 ### 🧰 Main Tools
 
-![Godot Engine](https://shields.io)
-![Python](https://shields.io)
-![Kotlin](https://shields.io)
-![Android Studio](https://shields.io)
+**Godot Engine, Android Studio, GDScript, Kotlin, Python**
