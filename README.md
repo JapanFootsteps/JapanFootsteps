@@ -1,16 +1,21 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**JapanFootsteps/JapanFootsteps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build games, bots, and mobile experiences.  
+Currently focusing on game development with the **Godot Engine**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I Build
+
+* 🎮 **Games:** Prototyping and developing interactive games in Godot.
+* 🤖 **Discord Bots:** Automating server tasks and creating custom utilities using Python.
+* 📱 **Android:** Developing mobile web and app projects with Kotlin & Android Studio.
+
+---
+
+### 🧰 Main Tools
+
+![Godot Engine](https://shields.io)
+![Python](https://shields.io)
+![Kotlin](https://shields.io)
+![Android Studio](https://shields.io)
